@@ -8,5 +8,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="Course-Module" />
+    <orderEntry type="module" module-name="Student-Module" />
   </component>
 </module>
